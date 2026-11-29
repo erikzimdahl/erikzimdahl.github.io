@@ -81,6 +81,7 @@ main {
     font-weight: 500;
     transition: color 200ms ease-out;
 }
+
 .logo:hover {
     color: var(--color-blue-700);
     transition: color 0ms ease-out;
@@ -123,9 +124,11 @@ nav a {
     padding-block: 4px;
     transition: color 200ms ease-out;
 }
+
 nav a:first-child {
     padding-left: 0px;
 }
+
 nav a:last-child {
     padding-right: 0px;
 }
@@ -133,88 +136,4 @@ nav a:last-child {
 nav a:hover {
     color: var(--color-blue-900);
     transition: color 0ms ease-out;
-}
-
-.moln {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    padding-block: 32px;
-    text-align: center;
-}
-
-.molnflex {
-    display: flex;
-    gap: 8px;
-    align-items: center;
-}
-
-.molnflex img {
-    min-width: 0;
-    border-radius: 16px;
-}
-
-.fargbeskrivning {
-    padding-block: 32px;
-}
-
-.fargcontainer {
-    padding-block: 32px;
-    max-width: 640px;
-}
-.fargcontainer h1,
-.fargcontainer h2 {
-    padding-bottom: 8px;
-}
-
-
-.simultankontrast {
-    padding-block: 8px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-    margin-bottom: 32px;
-}
-.ytterlåda {
-    aspect-ratio: 1 / 1;
-    display: grid;
-    place-items: center;
-    background-color: #333;
-    border-radius: 32px;
-}
-.innerlåda {
-    width: 35%;
-    aspect-ratio: 1 / 1;
-    background-color: #7D7D7D;
-    border-radius: 24px;
-}
-.mork { background-color: #1C1C1C; }
-.ljus { background-color: #E8E8E4; }
-
-.matt { background-color: #8A8A88; }
-.intensiv { background-color: #1D5FD6; }
-.matt .innerlåda, .intensiv .innerlåda { background-color: #5678B5; }
-
-.gul { background-color: #E5BF3A; }
-.blå { background-color: #2B6EA8; }
-.gul .innerlåda, .blå .innerlåda { background-color: #6F9468; }
-
-.omhemsidan {
-    margin-block: 32px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
-@media (max-width: 768px) {
-    .molnflex {
-        flex-wrap: wrap;
-        align-items: stretch;
-    }
-    .molnflex img {
-        height: 180px;
-        width: auto;
-        flex-grow: 1;
-        object-fit: cover;
-    }
 }
