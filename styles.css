@@ -6,7 +6,6 @@
 
 html {
     scroll-behavior: smooth;
-    font-size: 16px;
     font-family: system-ui, sans-serif;
 }
 
@@ -136,11 +135,6 @@ nav a:hover {
     transition: color 0ms ease-out;
 }
 
-.moln h1 {
-    font-size: 24px;
-    font-weight: 700;
-}
-
 .moln {
     display: flex;
     flex-direction: column;
@@ -168,15 +162,8 @@ nav a:hover {
     padding-block: 32px;
     max-width: 640px;
 }
-.fargcontainer h1 {
-    font-size: 32px;
-    font-weight: 500;
-    padding-bottom: 8px;
-}
-
+.fargcontainer h1,
 .fargcontainer h2 {
-    font-size: 20px;
-    font-weight: 500;
     padding-bottom: 8px;
 }
 
