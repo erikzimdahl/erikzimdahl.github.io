@@ -194,6 +194,8 @@ nav a:hover {
 }
 
 main {
+    padding-top: 32px;
+    padding-bottom: 96px;
     background-color: var(--color-neutral-100);
 }
 
@@ -213,14 +215,12 @@ footer {
 ================================================================ */
 
 .moln {
-    padding-top: 32px;
-    margin-bottom: 96px;
-    text-align: center;
+    margin-bottom: 24px;
 }
 
 .molnflex {
     display: flex;
-    gap: 8px;
+    gap: 12px;
     flex-wrap: wrap;
 }
 
@@ -236,7 +236,7 @@ footer {
 
 @media (max-width: 768px) {
     .molnflex {
-        gap: 6px;
+        gap: 8px;
     }
     .molnflex img {
         height: 180px;
@@ -250,7 +250,6 @@ footer {
 
 .fargcontainer {
     max-width: 640px;
-    padding-top: 32px;
 }
 
 .fargbeskrivning {
@@ -262,10 +261,6 @@ footer {
     grid-template-columns: 1fr 1fr;
     gap: 16px;
     margin-bottom: 40px;
-}
-
-.simultankontrast:last-child {
-    margin-bottom: 96px;
 }
 
 .ytterlåda {
@@ -297,7 +292,3 @@ footer {
 /* ================================================================
     § OM HEMSIDAN
 ================================================================ */
-
-.om-hemsidan {
-    padding-block: 32px;
-}
